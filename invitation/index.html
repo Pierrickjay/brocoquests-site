@@ -39,6 +39,7 @@ h1{font-size:1.4rem;font-weight:900;margin-bottom:16px}
   const recipient = params.get('d') === 'child' ? 'child' : 'parent';
   const code = params.get('c') || '';
   const orthoName = params.get('n') || '';
+  const signature = ((recipient === 'child' ? 'Ton' : 'Votre') + ' orthophoniste ' + orthoName).trim();
 
   function buildMessage() {
     if (recipient === 'parent')
@@ -46,14 +47,14 @@ h1{font-size:1.4rem;font-weight:900;margin-bottom:16px}
         'Bonjour, voici le lien pour installer BrocoQuests sur le téléphone de votre enfant, pour ses exercices entre nos séances : ' + APP_LINK,
         "Puis dans l'application, cliquez sur Commencer, puis J'ai un code et entrez : " + code + ". Autorisez les notifications et laissez l'application vous guider.",
         'Merci',
-        orthoName,
+        signature,
       ].join('\n');
 
     return [
       'Bonjour, voici le lien pour installer BrocoQuests sur ton téléphone, pour tes exercices entre nos séances : ' + APP_LINK,
       "Puis dans l'application, clique sur Commencer, puis J'ai un code et entre : " + code + ". Autorise les notifications et laisse l'application te guider.",
       'Merci',
-      orthoName,
+      signature,
     ].join('\n');
   }
 

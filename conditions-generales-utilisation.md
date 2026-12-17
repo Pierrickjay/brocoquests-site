@@ -10,7 +10,7 @@
 
 **BrocoQuests** est une application mobile éditée par :
 - **Entreprise :** BROCOCOMPAGNIE
-- **Email :** brocoquests@gmail.com
+- **Email :** contact@brocoquests.fr
 - **Hébergement :** Railway (www.railway.app)
 
 ### 1.2 Acceptation des conditions
@@ -59,7 +59,7 @@ Vous êtes entièrement responsable de :
 - Toutes les activités effectuées depuis votre compte
 - Toute utilisation de votre compte, qu'elle soit autorisée ou non
 
-En cas d'utilisation non autorisée de votre compte, vous devez nous en informer immédiatement à : brocoquests@gmail.com
+En cas d'utilisation non autorisée de votre compte, vous devez nous en informer immédiatement à : contact@brocoquests.fr
 
 ### 3.4 Un seul compte par personne
 
@@ -192,7 +192,7 @@ Cependant, nous nous réservons le droit (sans obligation) de :
 
 ### 6.4 Signalement de contenu
 
-Si vous identifiez du contenu inapproprié ou qui viole ces CGU, veuillez nous le signaler à : brocoquests@gmail.com
+Si vous identifiez du contenu inapproprié ou qui viole ces CGU, veuillez nous le signaler à : contact@brocoquests.fr
 
 ## 7. Propriété intellectuelle
 
@@ -275,7 +275,7 @@ La suspension ou la suppression de votre compte en raison d'une violation des pr
 
 ### 11.2 Résiliation par vous
 
-Vous pouvez à tout moment supprimer votre compte depuis les paramètres de l'application ou en nous contactant à : brocoquests@gmail.com
+Vous pouvez à tout moment supprimer votre compte depuis les paramètres de l'application ou en nous contactant à : contact@brocoquests.fr
 
 ### 11.3 Conséquences de la résiliation
 
@@ -323,7 +323,7 @@ Les présentes CGU sont régies et interprétées conformément au droit frança
 ### 14.2 Règlement des litiges
 
 **Médiation préalable :**
-En cas de litige relatif à l'interprétation ou à l'exécution des présentes CGU, nous encourageons une résolution amiable. Vous pouvez nous contacter à : brocoquests@gmail.com
+En cas de litige relatif à l'interprétation ou à l'exécution des présentes CGU, nous encourageons une résolution amiable. Vous pouvez nous contacter à : contact@brocoquests.fr
 
 **Médiation de la consommation :**
 Conformément à l'article L. 612-1 du Code de la consommation, vous avez le droit de recourir gratuitement à un médiateur de la consommation en vue de la résolution amiable d'un litige vous opposant à nous.
@@ -335,11 +335,11 @@ Conformément à l'article L. 612-1 du Code de la consommation, vous avez le dro
 
 Pour toute question concernant ces Conditions Générales d'Utilisation :
 
-**Email :** brocoquests@gmail.com
+**Email :** contact@brocoquests.fr
 
-**Support technique :** brocoquests@gmail.com
+**Support technique :** contact@brocoquests.fr
 
-**Retours et suggestions :** brocoquests@gmail.com
+**Retours et suggestions :** contact@brocoquests.fr
 
 ---
 

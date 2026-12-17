@@ -130,7 +130,7 @@ function head({ title, description, path, ogTitle }) {
 <header class="topbar"><a href="/" class="brand"><img src="/favicon-32x32.png" alt="" width="28" height="28">BrocoQuests</a><a href="${ctaUrl('topbar')}" class="topbar-cta">Télécharger l'app</a></header>`;
 }
 
-const footer = `<footer><p><a href="/">Accueil</a> · <a href="/${MODULE.slug}/">Fiches d'orthographe</a> · <a href="/legal.html">Documents légaux</a></p><p>Questions ? <a href="mailto:brocoquests@gmail.com">brocoquests@gmail.com</a></p></footer>`;
+const footer = `<footer><p><a href="/">Accueil</a> · <a href="/${MODULE.slug}/">Fiches d'orthographe</a> · <a href="/legal.html">Documents légaux</a></p><p>Questions ? <a href="mailto:contact@brocoquests.fr">contact@brocoquests.fr</a></p></footer>`;
 
 const breadcrumbLd = items => ({
   '@context': 'https://schema.org', '@type': 'BreadcrumbList',

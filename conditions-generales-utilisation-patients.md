@@ -70,7 +70,6 @@ Nous vous accordons le droit personnel et gratuit d'utiliser l'application pour 
 - contourner la sécurité de l'application ou perturber son fonctionnement ;
 - copier, extraire ou diffuser ses contenus sans notre autorisation.
 
-Évitez aussi d'écrire des informations personnelles (nom, adresse, téléphone…) dans les réponses aux exercices.
 
 En cas d'utilisation frauduleuse ou dangereuse pour le service, nous pouvons suspendre l'accès. Sauf urgence, nous prévenons d'abord votre orthophoniste.
 

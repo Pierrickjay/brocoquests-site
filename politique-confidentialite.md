@@ -10,7 +10,7 @@ Bienvenue sur BrocoQuests. La protection de vos données personnelles est une pr
 
 BrocoQuests est exploité par BROCOCOMPAGNIE (ci-après "nous", "notre" ou "nos").
 
-Pour toute question concernant cette politique, vous pouvez nous contacter à : brocoquests@gmail.com
+Pour toute question concernant cette politique, vous pouvez nous contacter à : contact@brocoquests.fr
 
 ## 2. Données que nous collectons
 
@@ -150,7 +150,7 @@ Lorsque le traitement est fondé sur votre consentement, vous pouvez le retirer 
 
 ### 7.8 Comment exercer vos droits
 
-Pour exercer vos droits, contactez-nous à : **brocoquests@gmail.com**
+Pour exercer vos droits, contactez-nous à : **contact@brocoquests.fr**
 
 Nous vous répondrons dans un délai maximum de **30 jours** (1 mois).
 
@@ -176,7 +176,7 @@ Vous pouvez supprimer ces données à tout moment en vous déconnectant ou en d�
 
 ## 9. Protection des mineurs
 
-BrocoQuests n'est pas destiné aux enfants de moins de 15 ans. Nous ne collectons pas sciemment de données personnelles auprès de mineurs de moins de 15 ans. Si vous êtes parent ou tuteur et que vous découvrez que votre enfant nous a fourni des données personnelles, contactez-nous immédiatement à brocoquests@gmail.com pour que nous puissions supprimer ces informations.
+BrocoQuests n'est pas destiné aux enfants de moins de 15 ans. Nous ne collectons pas sciemment de données personnelles auprès de mineurs de moins de 15 ans. Si vous êtes parent ou tuteur et que vous découvrez que votre enfant nous a fourni des données personnelles, contactez-nous immédiatement à contact@brocoquests.fr pour que nous puissions supprimer ces informations.
 
 ## 10. Modifications de cette politique
 
@@ -191,7 +191,7 @@ La date de "Dernière mise à jour" en haut de ce document indique quand cette p
 **Responsable du traitement des données :**
 
 - Nom : BROCOCOMPAGNIE (SAS)
-- Email : brocoquests@gmail.com
+- Email : contact@brocoquests.fr
 
 **Cadre légal :**
 Cette politique de confidentialité est établie conformément :
@@ -203,7 +203,7 @@ Cette politique de confidentialité est établie conformément :
 
 Pour toute question concernant cette politique de confidentialité ou le traitement de vos données personnelles :
 
-**Email :** brocoquests@gmail.com
+**Email :** contact@brocoquests.fr
 
 BROCOCOMPAGNIE n'est pas tenue de désigner un Délégué à la Protection des Données. L'adresse ci-dessus constitue votre point de contact unique pour toute question relative à la protection de vos données.
 

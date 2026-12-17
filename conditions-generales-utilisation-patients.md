@@ -11,7 +11,7 @@
 - On ne te demande ni ton nom, ni ton e-mail, ni ton âge.
 - Ton orthophoniste voit tes réponses et tes résultats, pour t'aider à progresser.
 - **Si tu as moins de 18 ans, lis cette page avec un parent.** Si tu as moins de 15 ans, c'est ton parent qui accepte pour toi.
-- Une question, ou envie d'arrêter ? Parles-en à ton orthophoniste ou à tes parents, ou écris à brocoquests@gmail.com.
+- Une question, ou envie d'arrêter ? Parles-en à ton orthophoniste ou à tes parents, ou écris à contact@brocoquests.fr.
 
 Ce résumé vous aide à comprendre l'essentiel. Les conditions complètes suivent.
 
@@ -21,7 +21,7 @@ Ces conditions s'appliquent aux personnes qui utilisent BrocoQuests avec un **co
 
 Elles remplacent, pour cet usage, les [conditions générales de l'application classique](conditions-generales-utilisation.html). Si vous créez aussi un compte BrocoQuests classique, ce sont les conditions classiques qui s'appliquent à ce compte.
 
-**Éditeur :** BROCOCOMPAGNIE (SAS) – brocoquests@gmail.com
+**Éditeur :** BROCOCOMPAGNIE (SAS) – contact@brocoquests.fr
 
 **Hébergeur :** Railway (www.railway.app)
 
@@ -142,7 +142,7 @@ Les échanges avec l'application sont chiffrés et l'accès aux données est lim
 Vous pouvez demander à consulter, corriger, récupérer ou effacer vos données, à en limiter l'utilisation ou à vous y opposer, dans les conditions prévues par la loi. Si le patient est mineur, il peut faire cette demande avec son parent ou représentant légal, ou celui-ci peut la faire pour lui.
 
 - **Pour votre suivi** (résultats, alias, notes) : adressez-vous d'abord à votre orthophoniste.
-- **Pour l'application** : écrivez à **brocoquests@gmail.com**.
+- **Pour l'application** : écrivez à **contact@brocoquests.fr**.
 
 Comme nous ne connaissons pas votre identité, nous pouvons avoir besoin de votre code patient pour retrouver vos données et de l'aide de votre orthophoniste pour vérifier votre demande. N'envoyez aucun document médical. Nous répondons dans un délai d'un mois. Votre e-mail sert uniquement à traiter votre demande.
 
@@ -172,4 +172,4 @@ Ces conditions sont soumises au droit français. En cas de désaccord, contactez
 
 ## 12. Contact
 
-BROCOCOMPAGNIE – **brocoquests@gmail.com**
+BROCOCOMPAGNIE – **contact@brocoquests.fr**

@@ -50,6 +50,7 @@
     hideFor(days);
     banner.remove();
     root.style.paddingTop = initialPaddingTop;
+    root.style.removeProperty('--app-banner-height');
   }
 
   banner.querySelector('.android-banner-close').addEventListener('click', function () {
@@ -61,6 +62,8 @@
 
   document.head.appendChild(style);
   document.body.prepend(banner);
-  // The banner is fixed so it never fights with each page's body layout; the page is pushed down instead
+  // The banner is fixed so it never fights with each page's body layout; the page is pushed down instead.
+  // Fixed elements of the page are not pushed: they offset themselves with --app-banner-height
   root.style.paddingTop = banner.offsetHeight + 'px';
+  root.style.setProperty('--app-banner-height', banner.offsetHeight + 'px');
 })();

@@ -66,10 +66,14 @@
       var res = document.createElement('div');
       res.className = 'quiz-result';
       var perfect = score === questions.length;
-      res.innerHTML = '<p class="quiz-score">' + score + ' / ' + questions.length + '</p>' +
-        '<p>' + (perfect ? 'Sans faute ! Reste à ne pas l\'oublier dans 3 semaines, et pour ça il y a une solution.'
-          : 'Encore quelques hésitations. Dans l\'app, cette règle revient jusqu\'à ce qu\'elle devienne naturelle pour toi.') + '</p>' +
-        '<a class="btn" href="/app/?src=site&camp=' + encodeURIComponent(camp + '-quiz') + '">Continuer dans l\'app →</a>';
+      // Messages et provenance personnalisables : data-ok, data-ko, data-src
+      var msg = perfect
+        ? box.getAttribute('data-ok') || 'Sans faute ! Reste à ne pas l\'oublier dans 3 semaines, et pour ça il y a une solution.'
+        : box.getAttribute('data-ko') || 'Encore quelques hésitations. Dans l\'app, cette règle revient jusqu\'à ce qu\'elle devienne naturelle pour toi.';
+      var src = box.getAttribute('data-src') || 'site';
+      res.innerHTML = '<p class="quiz-score">' + score + ' / ' + questions.length + '</p><p></p>' +
+        '<a class="btn" href="/app/?src=' + encodeURIComponent(src) + '&camp=' + encodeURIComponent(camp + '-quiz') + '">Continuer dans l\'app →</a>';
+      res.querySelector('p:nth-child(2)').textContent = msg;
       box.appendChild(res);
     }
   });

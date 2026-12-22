@@ -244,6 +244,7 @@ writeFileSync(homePath, home);
 const urls = [
   { loc: '/', freq: 'weekly', prio: '1.0' },
   { loc: '/supports/', freq: 'monthly', prio: '0.5' },
+  { loc: '/score-iae-message/', freq: 'monthly', prio: '0.8', mod: '2026-12-21' },
   { loc: `/${MODULE.slug}/`, freq: 'weekly', prio: '0.8' },
   ...regles.map(r => ({ loc: `/${MODULE.slug}/${r.slug}/`, freq: 'monthly', prio: '0.7', mod: r.miseAJour })),
 ];
